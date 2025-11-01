@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="lgavidiaS2.Views.LoginPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Login">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="12">
+            <Image Source="logoiess" HeightRequest="90" HorizontalOptions="Center"/>
+            <Label Text="Usuario" />
+            <Entry x:Name="UserEntry" Placeholder="Carlos, Ana o Jose" ReturnType="Next"/>
+            <Label Text="Contraseña" />
+            <Entry x:Name="PassEntry" Placeholder="••••••••" IsPassword="True" ReturnType="Go"/>
+            <Button Text="Ingresar" Clicked="OnIngresar" CornerRadius="10"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+

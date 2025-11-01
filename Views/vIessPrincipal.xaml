@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="lgavidiaS2.Views.vIessPrincipal"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Ingreso">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="8">
+            <Label x:Name="lblBienvenida" Text="Bienvenido" FontSize="20" FontAttributes="Bold"/>
+            <!-- aquí va tu formulario / botón hacia vSalario -->
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
